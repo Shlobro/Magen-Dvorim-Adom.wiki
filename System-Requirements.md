@@ -1,5 +1,3 @@
-# System Requirements
-
 ## Functional Requirements
 
 ### Authentication and Authorization
