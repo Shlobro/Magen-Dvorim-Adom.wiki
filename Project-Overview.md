@@ -1,5 +1,3 @@
-# Project Overview
-
 ## Background
 
 Magen Dvorim Adom is a volunteer-driven initiative aimed at rescuing bee swarms that settle in human-populated areas. Currently, the organization coordinates rescues through WhatsApp groups, which lack structured data storage and tracking.
