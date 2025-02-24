@@ -16,5 +16,11 @@ Welcome to the **Magen Dvorim Adom** project wiki! <br>This system is designed t
 * Database for swarm locations and interventions
 * Mobile-friendly interface
 
+## Getting Started
+1. Check the [[Project Overview]] for background information
+2. Review the [[System Requirements]] for detailed specifications
+3. Understand the system design in [[Risk Assessment]]
+4. Review potential risks in [[Use Case Documentation]]
+
 ## Contact
 For any questions or concerns, please open an issue in the GitHub repository.
