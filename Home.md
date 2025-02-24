@@ -1,6 +1,5 @@
 # Magen Dvorim Adom
-Welcome to the **Magen Dvorim Adom** project wiki! 
-This system is designed to optimize and manage bee swarm rescue operations across Israel.
+Welcome to the **Magen Dvorim Adom** project wiki! <br>This system is designed to optimize and manage bee swarm rescue operations across Israel.
 
 ## Quick Navigation
 * [[Project Overview]]
