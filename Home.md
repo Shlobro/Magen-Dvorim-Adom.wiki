@@ -15,3 +15,6 @@ Welcome to the **Magen Dvorim Adom** project wiki! <br>This system is designed t
 * Volunteer assignment and tracking
 * Database for swarm locations and interventions
 * Mobile-friendly interface
+
+## Contact
+For any questions or concerns, please open an issue in the GitHub repository.
