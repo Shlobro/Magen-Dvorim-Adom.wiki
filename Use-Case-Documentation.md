@@ -14,7 +14,7 @@
 
 ## Use-Case UML
 
-![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/magen%20dvorim%20adom%20use%20cases.png?raw=true)
+![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/magen%20dvorim%20adom%20use%20cases%20updated.png?raw=true)
 
 
 ## User Use cases:
