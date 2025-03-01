@@ -1,39 +1,39 @@
 ## Functional Requirements
 
-### Authentication and Authorization
+### 1. Submitting and Viewing Forms
 
-* System shall provide login functionality and role-based permissions.
+* Users should be able to fill out and submit a report form in a maximum of 3 clicks.
 
-* User roles include Coordinator, Volunteer, and Data Analyst.
+* A form management system accessible from any mobile device.
 
-### Swarm Management
+### 2. Volunteer Identification and Data Management
 
-* System shall allow swarm tracking and documentation.
+* Volunteers will be verified using their phone number and ID.
 
-* Volunteers can report, accept, and mark swarms as resolved.
+* Database storing volunteers experience level, equipment, and geographical assignment.
 
-### Volunteer Coordination
+### 3. User Access and Authentication
 
-* System shall allow coordinators to assign tasks based on availability.
- 
-* Volunteer experience levels shall be recorded for better task assignment.
+* Login will be available via email + password.
+
+### 4. Efficient Volunteer Assignment Process
+
+* The system should recommend a volunteer within 5 seconds based on location, availability, and experience.
+
+### 5. Task Management and History Retention
+
+* Every reported swarm should be saved in the system, with access to case history by volunteer or location.
 
 ## Non-Functional Requirements
 
-### Performance
+### 1. Fast and Easy Access
 
-* System shall support up to 200 concurrent users.
+* Page load times should not exceed 2 seconds for key functionalities.
 
-* Response time should be under 2 seconds for core operations.
+### 2. Free System
 
-### Design & Maintainability
+* The platform will be open-source and free to use, with no subscription or payment required from volunteers.
 
-* Mobile-responsive user interface.
+### 3. Data and Statistics
 
-* Consistent branding and user-friendly experience.
-
-### Communication
-
-* SMS notifications for urgent swarm reports.
-
-* Automatic email confirmations for volunteer assignments.
+* Reports on swarm incidents, response times, and swarm distribution will be displayed in a dashboard with an export-to-Excel feature.
