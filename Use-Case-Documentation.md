@@ -47,4 +47,6 @@
 * Swarm records must be **retained for a minimum of 6 months.**
 
 
+## Use-Case UML
+
 ![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/magen%20dvorim%20adom%20use%20cases.png?raw=true)
