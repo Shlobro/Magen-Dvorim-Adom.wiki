@@ -3,9 +3,6 @@
 
 ## Risk Table
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
 # | Description / Impact | Prob (%) | Impact (L, M, H, VH) | Risk Code | Mitigation Plan / Contingency Plan | Status (to be checked periodically)
 -- | -- | -- | -- | -- | -- | --
 1 | Lack of available volunteers for a swarm report | 20% | M | 4 | Implement an automated priority notification system |  
@@ -18,9 +15,7 @@
 8 | Unclear reporting guidelines leading to data inconsistencies | ?? | H | 2 | Standardize reporting format and provide training |  
 9 | Failure in automated notification system | 70% | H | 2 | Conduct regular system tests and implement redundancies |  
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+
 ## Monitoring & Review
 
 - Weekly review of high-risk items
