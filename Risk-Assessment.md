@@ -1,21 +1,18 @@
-
-
 ## Risk Table
 
-| # | Description / Impact | Prob (%) | Impact (L, M, H, VH) | Risk Code | Mitigation Plan / Contingency Plan | Status (to be checked periodically) |
-|---|----------------------|----------|----------------------|-----------|---------------------------------|------------------------------------|
-| 1 | Lack of available volunteers for a swarm report | 20%      | M                    | 4         | Implement an automated priority notification system |                                    |
-| 2 | Swarm records accidentally deleted | 80%      | M                    | 3         | Implement automated backups |                                    |
-| 3 | Platform inaccessible due to overload | 80%      | H                    | 2         | Optimize database queries and scale infrastructure |                                    |
-| 4 | Volunteer schedule conflicts | 0%       | L                    | 4         | Cross-train multiple volunteers to cover absences |                                    |
-| 5 | Server downtime during peak hours | 80%      | H                    | 2         | Implement a load balancer and server monitoring |                                    |
-| 6 | Miscommunication between teams | 50%      | M                    | 3         | Establish a standardized communication protocol |                                    |
-| 7 | Unexpected weather conditions affecting operations | 20%      | M                    | 4         | Develop contingency plans for extreme weather |                                    |
-| 8 | Unclear reporting guidelines leading to data inconsistencies | ??       | H                    | 2         | Standardize reporting format and provide training |                                    |
-| 9 | Failure in automated notification system | 70%      | H                    | 2         | Conduct regular system tests and implement redundancies |                                    |
+| #  | Description / Impact                                   | Prob (%) | Impact (L, M, H, VH) | Risk Code | Mitigation Plan / Contingency Plan                                | Status (to be checked periodically) |
+|----|------------------------------------------------------|----------|----------------------|-----------|----------------------------------------------------------------|------------------------------------|
+| 1  | Swarm records accidentally deleted                  | 80%      | M                    | 3         | Implement automated backups                                    |                                    |
+| 2  | Platform inaccessible due to overload               | 80%      | H                    | 2         | Optimize database queries and scale infrastructure             |                                    |
+| 3  | Server downtime during peak hours                   | 80%      | H                    | 2         | Implement a load balancer and server monitoring                |                                    |
+| 4  | Miscommunication between members                    | 50%      | M                    | 3         | Establish a standardized communication protocol                |                                    |
+| 5  | Unclear reporting guidelines leading to data inconsistencies | 60%      | H                    | 2         | Standardize reporting format and provide training              |                                    |
+| 6  | Failure in automated notification system            | 70%      | H                    | 2         | Conduct regular system tests and implement redundancies        |                                    |
+| 7  | Team members being called to reserves               | 100%      | VH                    | 1         | Develop a contingency staffing plan or reduce final product    |                                    |
+| 8  | Key personnel leaving unexpectedly                  | 35%      | H                    | 2         | Maintain detailed documentation and succession planning        |                                    |
 
 ## Monitoring & Review
 
-- Weekly review of high-risk items
-- Monthly review of medium-risk items
-- Immediate review upon incident occurrence
+- **Weekly** review of high-risk items  
+- **Monthly** review of medium-risk items  
+- **Immediate** review upon incident occurrence  
