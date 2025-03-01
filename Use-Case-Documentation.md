@@ -45,3 +45,6 @@
 * Coordinators must **confirm task completion** before closure.
 
 * Swarm records must be **retained for a minimum of 6 months.**
+
+
+![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/magen%20dvorim%20adom%20use%20cases.png?raw=true)
