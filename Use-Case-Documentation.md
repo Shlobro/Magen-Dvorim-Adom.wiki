@@ -18,7 +18,7 @@
 
 
 ## Use-Case Template
-# User Use cases:
+### User Use cases:
 
 ### Use Case 1: Accessing the Website
 **Name:** Access Website  
