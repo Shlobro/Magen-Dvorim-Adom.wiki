@@ -1,6 +1,5 @@
 ## Risk Management Plan
 
-# Risk Management
 
 ## Risk Table
 
