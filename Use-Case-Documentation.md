@@ -17,7 +17,7 @@
 ![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/magen%20dvorim%20adom%20use%20cases.png?raw=true)
 
 
-### Use-Case Template
+## Use-Case Template
 # User Use cases:
 
 ### Use Case 1: Accessing the Website
