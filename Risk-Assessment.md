@@ -1,39 +1,23 @@
 ## Risk Management Plan
 
-<table>
-  <tr>
-    <th>#</th>
-    <th>Name</th>
-    <th>Description</th>
-    <th>Prob (%)</th>
-    <th>Impact</th>
-    <th>Mitigation Plan</th>
-  </tr>
-  <tr>
-    <td>1</td>
-    <td>Volunteer Unavailability</td>
-    <td>Lack of available volunteers for a swarm report</td>
-    <td>50%</td>
-    <td>High</td>
-    <td>Implement an automated priority notification system</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>Data Loss</td>
-    <td>Swarm records accidentally deleted</td>
-    <td>20%</td>
-    <td>Very High</td>
-    <td>Implement automated backups</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>System Downtime</td>
-    <td>Platform inaccessible due to overload</td>
-    <td>30%</td>
-    <td>High</td>
-    <td>Optimize database queries and scale infrastructure</td>
-  </tr>
-</table>
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Sort | Name | Description / Impact | Owner | Prob (%) | Impact (L, M, H, VH) | Risk Code | Mitigation Plan / Contingency Plan | Status (to be checked periodically)
+-- | -- | -- | -- | -- | -- | -- | -- | --
+  | Example 0 | Lack of available volunteers for a swarm report |   | 20% | M | 4 | Implement an automated priority notification system |  
+  | Example 1 | Swarm records accidentally deleted |   | 80% | M | 3 | Implement automated backups |  
+  | Example 2 | Platform inaccessible due to overload |   | 80% | H | 2 | Optimize database queries and scale infrastructure |  
+  | Example 3 | Volunteer schedule conflicts |   | 0% | L | 4 | Cross-train multiple volunteers to cover absences |  
+  | Example 4 | Server downtime during peak hours |   | 80% | H | 2 | Implement a load balancer and server monitoring |  
+  | Example 5 | Miscommunication between teams |   | 50% | M | 3 | Establish a standardized communication protocol |  
+  | Example 6 | Unexpected weather conditions affecting operations |   | 20% | M | 4 | Develop contingency plans for extreme weather |  
+  | Example 7 | Unclear reporting guidelines leading to data inconsistencies |   | ?? | H | 2 | Standardize reporting format and provide training |  
+  | Example 8 | Failure in automated notification system |   | 70% | H | 2 | Conduct regular system tests and implement redundancies |  
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ## Monitoring & Review
 
