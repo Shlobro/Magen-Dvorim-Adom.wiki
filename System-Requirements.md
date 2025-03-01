@@ -12,15 +12,11 @@
 
 * Database storing volunteers experience level, equipment, and geographical assignment.
 
-### 3. User Access and Authentication
-
-* Login will be available via email + password.
-
-### 4. Efficient Volunteer Assignment Process
+### 3. Efficient Volunteer Assignment Process
 
 * The system should recommend a volunteer within 5 seconds based on location, availability, and experience.
 
-### 5. Task Management and History Retention
+### 4. Task Management and History Retention
 
 * Every reported swarm should be saved in the system, with access to case history by volunteer or location.
 
