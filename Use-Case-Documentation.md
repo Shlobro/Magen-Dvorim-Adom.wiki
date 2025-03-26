@@ -130,67 +130,52 @@
 **Post Conditions:**  
 - The coordinator is authenticated and can manage inquiries and volunteers.
 
-Use Case: Access and Submit Inquiry with Photo Attachment
-Brief Description
-A user accesses the website, fills out the inquiry form, and attaches a required photo as part of the submission process.
+### Use Case 2: Receiving an Inquiry from a User
+**Name:** Receive Inquiry from User  
+**Brief Description:** The coordinator receives an inquiry that has been submitted by a user.  
+**Actors:** Coordinator  
+**Preconditions:**  
+- The inquiry system is operational.  
+- Users have submitted inquiries.  
+**Basic Flow:**  
+- The system notifies the coordinator of a new inquiry.  
+- The coordinator reviews the inquiry details.  
+- The inquiry is processed or assigned to a volunteer.  
+**Alternate Flows:**  
+- The coordinator manually searches for inquiries.  
+**Exception Flows:**  
+- The inquiry submission is incomplete.  
+- System errors prevent the inquiry from being accessed.  
+**Post Conditions:**  
+- The inquiry is acknowledged and ready for processing.
 
-Actors
-User
+### Use Case 3: Assign and Send Inquiry to Volunteer
+**Name:** Assign and Notify Volunteer
+**Brief Description:**
+- The coordinator selects an available volunteer to handle a bee swarm inquiry and ensures that the volunteer receives all necessary details to take action.
+**Actors:** Coordinator
+**Preconditions:**
+- Volunteers are registered and available in the system.
+- The inquiry has not yet been assigned.
+- Volunteer contact information is available.
 
-Preconditions
-The website is accessible.
+**Basic Flow:**
+1. The coordinator searches for available volunteers based on location, experience, and availability.
+2. The coordinator selects a suitable volunteer.
+3. The system assigns the inquiry to the chosen volunteer.
+4.The system automatically sends the inquiry details to the volunteer via SMS/email/notification.
+5. The volunteer acknowledges receipt of the inquiry.
+**Alternate Flows:**
+- The coordinator chooses to auto-assign the volunteer using the system's recommendation algorithm.
+- The system automatically sends the notification without manual confirmation.
+**Exception Flows:**
+- No volunteers are available to handle the inquiry.
+- The selected volunteer declines or does not respond.
+- The notification fails to deliver.
+**Postconditions:**
+- The inquiry is successfully assigned and delivered to a volunteer who is ready to handle it.
 
-The inquiry form is available within the website.
-
-The system supports photo uploads, and attaching a photo is mandatory.
-
-Basic Flow
-User accesses the website.
-
-User navigates to the inquiry submission form.
-
-User fills in all required fields on the form.
-
-User selects the option to upload a photo.
-
-User chooses a photo from their device.
-
-System validates the form fields and the attached photo.
-
-User submits the inquiry form.
-
-System stores the submitted inquiry and the attached photo.
-
-Alternate Flows
-1. Save as Draft
-User opts to save the inquiry form as a draft.
-
-User can complete or modify it later.
-
-2. Multiple Photo Uploads
-User attaches the mandatory photo.
-
-User optionally attaches additional photos (if the system allows multiple attachments).
-
-Exception Flows
-1. Incomplete Form Submission
-If the user submits the form without filling all required fields, the system displays an error and prevents submission.
-
-2. Missing Photo Attachment
-If the user attempts to submit without attaching the required photo, the system displays an error message and rejects the submission.
-
-3. Photo Upload Issues
-If the photo format is unsupported or file size exceeds the allowed limit, the system rejects the upload and prompts the user to resolve the issue.
-
-4. System Error
-If an error occurs during submission, the inquiry and any attached photo are not processed, and the user is informed of the error.
-
-Post Conditions
-Successful Submission: The inquiry is recorded in the system with the attached photo.
-
-Failure Case: If errors occur, the inquiry is not submitted, and the user receives an appropriate error message.
-
-### Use Case 5: Managing Inquiries and Volunteers
+### Use Case 4: Managing Inquiries and Volunteers
 **Name:** Manage Inquiries and Volunteers  
 **Brief Description:** The coordinator oversees both inquiries and volunteer assignments.  
 **Actors:** Coordinator  
@@ -208,7 +193,7 @@ Failure Case: If errors occur, the inquiry is not submitted, and the user receiv
 **Post Conditions:**  
 - Inquiries and volunteer assignments are successfully updated.
 
-### Use Case 6: Receiving an Inquiry Summary from a Volunteer
+### Use Case 5: Receiving an Inquiry Summary from a Volunteer
 **Name:** Receive Inquiry Summary from Volunteer  
 **Brief Description:** The coordinator receives a summary report from a volunteer after they have handled an inquiry.  
 **Actors:** Coordinator  
@@ -225,7 +210,7 @@ Failure Case: If errors occur, the inquiry is not submitted, and the user receiv
 **Post Conditions:**  
 - The inquiry status is updated with the final report.
 
-### Use Case: Register as a Coordinator
+### Use Case 6: Register as a Coordinator
 **Name:** Coordinator Registration  
 **Brief Description:** A prospective coordinator creates their own account within the system, providing the necessary information to gain access to inquiry and volunteer management functionalities.  
 **Actors:**Coordinator  
