@@ -38,61 +38,53 @@
 **Post Conditions:**  
 - The user successfully reaches the website.
 
-### Use Case 2: Accessing the Inquiry System
-**Name:** Access Inquiry System  
-**Brief Description:** A user logs into the system to submit coordinator requests system.  
-**Actors:** User  
-**Preconditions:**  
-- The inquiry system is operational.  
-- The user has the necessary permissions to access the system.  
-**Basic Flow:**  
-- The user logs into the inquiry system.  
-- The user can view or submit inquiries.  
-**Exception Flows:**  
-- The system is under maintenance.  
-**Post Conditions:**  
-- The user successfully accesses the inquiry system.
+### Use Case 2: Access and Submit Inquiry with Photo Attachment
 
-### Use Case 3: Filling Out a Form
-**Name:** Fill Out Inquiry Form  
-**Brief Description:** A user fills out a form as part of submitting an inquiry.  
-**Actors:** User  
-**Preconditions:**  
-- The form is accessible within the system.  
-- The user has permissions to submit an inquiry.  
-**Basic Flow:**  
-- The user navigates to the form.  
-- The user fills in the required fields.  
-- The user submits the form.  
-- The system stores the submitted inquiry.  
-**Alternate Flows:**  
-- The user saves the form as a draft before submission.  
-**Exception Flows:**  
-- The user submits an incomplete form.  
-- The system encounters an error and does not process the form.  
-**Post Conditions:**  
-- The inquiry is successfully submitted and recorded.
+**Name:**  
+Access and Submit Inquiry with Photo Attachment
 
-### Use Case 4: Attaching Photos
-**Name:** Attach Photos to Inquiry  
-**Brief Description:** The user uploads photos as part of the inquiry submission.  
-**Actors:** User  
+**Brief Description:**  
+A user accesses the website, fills out the inquiry form, and attaches a required photo as part of the submission process.
+
+**Actors:**  
+- User
+
 **Preconditions:**  
-- The system supports photo uploads.  
-- The user has a valid inquiry to attach photos to.  
+- The website is accessible.  
+- The inquiry form is available within the website.  
+- The system supports photo uploads, and attaching a photo is mandatory.
+
 **Basic Flow:**  
+- The user accesses the website.  
+- The user navigates to the inquiry submission form.  
+- The user fills in all the required fields on the form.  
 - The user selects the option to upload a photo.  
 - The user chooses a photo from their device.  
-- The system validates and attaches the photo to the inquiry.  
-**Alternate Flows:**  
-- The user selects multiple photos.  
-**Exception Flows:**  
-- The photo format is unsupported.  
-- The file size exceeds the allowed limit.  
-**Post Conditions:**  
-- The photo is successfully attached to the inquiry.
+- The system validates the form fields and the attached photo.  
+- The user submits the inquiry form.  
+- The system stores the submitted inquiry and the attached photo.
 
-### Use Case 5: Submitting Feedback
+**Alternate Flows:**  
+- **Save as Draft:**  
+  The user opts to save the inquiry form as a draft to complete or modify it later.  
+- **Multiple Photo Uploads:**  
+  Although a photo is required, if the system allows, the user may attach additional photos.
+
+**Exception Flows:**  
+- **Incomplete Form Submission:**  
+  If the user submits the form without filling all required fields, the system displays an error and prevents submission.  
+- **Missing Photo Attachment:**  
+  If the user attempts to submit the inquiry without attaching the required photo, the system displays an error message and rejects the submission.  
+- **Photo Upload Issues:**  
+  If the photo format is unsupported or the file size exceeds the allowed limit, the system rejects the photo upload and prompts the user to resolve the issue.  
+- **System Error:**  
+  If the system encounters an error during the submission process, the inquiry (and any attached photo) is not processed, and the user is informed of the error.
+
+**Post Conditions:**  
+- The inquiry is successfully submitted and recorded in the system along with the attached photo.  
+- In the case of errors, the inquiry is not submitted, and the user receives an appropriate error message.
+
+### Use Case 3: Submitting Feedback
 **Name:** Provide Feedback  
 **Brief Description:** The user submits feedback about their experience with the system.  
 **Actors:** User  
