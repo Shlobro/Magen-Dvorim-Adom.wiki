@@ -149,27 +149,7 @@
 **Post Conditions:**  
 - The inquiry is acknowledged and ready for processing.
 
-### Use Case 3: Submitting an Additional Form for an Inquiry
-**Name:** Submit Additional Form for Inquiry  
-**Brief Description:** The coordinator submits an additional form related to a user’s inquiry.  
-**Actors:** Coordinator  
-**Preconditions:**  
-- An inquiry has already been submitted.  
-- The coordinator has permission to submit additional details.  
-**Basic Flow:**  
-- The coordinator fills out an additional form.  
-- The form includes extra details such as location and images.  
-- The coordinator submits the form.  
-- The system stores and links the form to the inquiry.  
-**Alternate Flows:**  
-- The coordinator saves the form as a draft before submission.  
-**Exception Flows:**  
-- The form submission fails due to missing fields.  
-- The system does not allow additional submissions.  
-**Post Conditions:**  
-- The inquiry now contains additional submitted details.
-
-### Use Case 4: Assigning a Volunteer
+### Use Case 3: Assigning a Volunteer
 **Name:** Select a Volunteer  
 **Brief Description:** The coordinator selects an available volunteer to handle an inquiry.  
 **Actors:** Coordinator  
@@ -189,7 +169,7 @@
 **Post Conditions:**  
 - The inquiry is assigned to a volunteer for handling.
 
-### Use Case 5: Sending the Inquiry to the Selected Volunteer
+### Use Case 4: Sending the Inquiry to the Selected Volunteer
 **Name:** Send Inquiry to Assigned Volunteer  
 **Brief Description:** The coordinator ensures the assigned volunteer receives the inquiry details.  
 **Actors:** Coordinator  
@@ -207,7 +187,7 @@
 **Post Conditions:**  
 - The volunteer has received the inquiry and is ready to handle it.
 
-### Use Case 6: Managing Inquiries and Volunteers
+### Use Case 5: Managing Inquiries and Volunteers
 **Name:** Manage Inquiries and Volunteers  
 **Brief Description:** The coordinator oversees both inquiries and volunteer assignments.  
 **Actors:** Coordinator  
@@ -225,7 +205,7 @@
 **Post Conditions:**  
 - Inquiries and volunteer assignments are successfully updated.
 
-### Use Case 7: Receiving an Inquiry Summary from a Volunteer
+### Use Case 6: Receiving an Inquiry Summary from a Volunteer
 **Name:** Receive Inquiry Summary from Volunteer  
 **Brief Description:** The coordinator receives a summary report from a volunteer after they have handled an inquiry.  
 **Actors:** Coordinator  
