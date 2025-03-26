@@ -17,6 +17,36 @@
 ![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/magen%20dvorim%20adom%20use%20cases%20updated%202.png?raw=true)
 
 # Use-Case Templates
+
+## Global Use Case: User Login
+**Name:** User Login
+**Brief Description:**
+- A system user (Coordinator, Volunteer, or Admin) logs into the platform to access their designated functionalities based on their role.
+
+**Actors:** Coordinator, Volunteer, Admin
+**Preconditions:**
+- The user is registered in the system.
+- The user has valid login credentials (email and password or phone number and code).
+- The system is online and accessible.
+
+**Basic Flow:**
+1. The user navigates to the login screen.
+2. The user enters their credentials.
+3. The system validates the credentials.
+4. The system authenticates the user and redirects them to their role-specific dashboard.
+
+**Alternate Flows:**
+- User uses two-factor authentication (2FA) via SMS or email.
+- User logs in via social account or OTP (if supported).
+
+**Exception Flows:**
+- Incorrect credentials are provided (system prompts for retry).
+- User account is locked (system displays relevant message).
+- Network/server error during login (system suggests trying again later).
+
+**Postconditions:**
+- The user is logged into the system with access to features permitted by their role.
+
 ## User Use cases:
 
 ### Use Case 1: Accessing the Website
