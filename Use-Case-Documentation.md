@@ -68,13 +68,13 @@
 **Post Conditions:**  
 - The user successfully reaches the website.
 
-### Use Case 2: Access and Submit Inquiry with Photo Attachment
+## Use Case 2: Access and Submit Inquiry with Photo Attachment
 
 **Name:**  
 Access and Submit Inquiry with Photo Attachment
 
 **Brief Description:**  
-A user accesses the website, fills out the inquiry form, and attaches a required photo as part of the submission process.
+A user accesses the website, fills out the inquiry form, and attaches a required photo as part of the submission process. This inquiry is specifically used to report a bee swarm observed by the user.
 
 **Actors:**  
 - User
@@ -87,7 +87,15 @@ A user accesses the website, fills out the inquiry form, and attaches a required
 **Basic Flow:**  
 - The user accesses the website.  
 - The user navigates to the inquiry submission form.  
-- The user fills in all the required fields on the form.  
+- The user provides all required details, including:  
+  - **Name** (Full name of the user)  
+  - **Contact Number** (User’s phone number)  
+  - **Location/Area** (Approximate area where the swarm is located)  
+  - **Bee Entrance or Exit Details** (Noting any visible entry or exit the bees use)  
+  - **Date of Observation** (Date when the user first noticed the swarm)  
+  - **Time of Observation** (Time of day when the user noticed the swarm)  
+  - **Email Address** (For follow-up communication)  
+  - **Swarm Annoyance or Distraction Level** (Indicate if bees are causing a nuisance or danger)  
 - The user selects the option to upload a photo.  
 - The user chooses a photo from their device.  
 - The system validates the form fields and the attached photo.  
@@ -96,41 +104,23 @@ A user accesses the website, fills out the inquiry form, and attaches a required
 
 **Alternate Flows:**  
 - **Save as Draft:**  
-  The user opts to save the inquiry form as a draft to complete or modify it later.  
+  - The user opts to save the inquiry form as a draft to complete or modify it later.  
 - **Multiple Photo Uploads:**  
-  Although a photo is required, if the system allows, the user may attach additional photos.
+  - Although a photo is required, if the system allows, the user may attach additional photos.
 
 **Exception Flows:**  
 - **Incomplete Form Submission:**  
-  If the user submits the form without filling all required fields, the system displays an error and prevents submission.  
+  - If the user submits the form without filling all required fields, the system displays an error and prevents submission.  
 - **Missing Photo Attachment:**  
-  If the user attempts to submit the inquiry without attaching the required photo, the system displays an error message and rejects the submission.  
+  - If the user attempts to submit the inquiry without attaching the required photo, the system displays an error message and rejects the submission.  
 - **Photo Upload Issues:**  
-  If the photo format is unsupported or the file size exceeds the allowed limit, the system rejects the photo upload and prompts the user to resolve the issue.  
+  - If the photo format is unsupported or the file size exceeds the allowed limit, the system rejects the photo upload and prompts the user to resolve the issue.  
 - **System Error:**  
-  If the system encounters an error during the submission process, the inquiry (and any attached photo) is not processed, and the user is informed of the error.
+  - If the system encounters an error during the submission process, the inquiry (and any attached photo) is not processed, and the user is informed of the error.
 
 **Post Conditions:**  
 - The inquiry is successfully submitted and recorded in the system along with the attached photo.  
 - In the case of errors, the inquiry is not submitted, and the user receives an appropriate error message.
-
-### Use Case 3: Submitting Feedback
-**Name:** Provide Feedback  
-**Brief Description:** The user submits feedback about their experience with the system.  
-**Actors:** User  
-**Preconditions:**  
-- The feedback form is available to the user.  
-**Basic Flow:**  
-- The user navigates to the feedback section.  
-- The user enters comments and ratings.  
-- The user submits the feedback.  
-- The system stores the feedback for review.  
-**Alternate Flows:**  
-- The user submits feedback via an alternate channel (e.g., email).  
-**Exception Flows:**  
-- The feedback submission fails due to a system error.  
-**Post Conditions:**  
-- The feedback is recorded and available for analysis.
 
 # Coordinators Use Cases:
 
