@@ -266,7 +266,7 @@ A user accesses the website, fills out the inquiry form, and attaches a required
 
 ---
 
-## Use Case: Volunteer Registration
+## Use Case 1: Volunteer Registration
 **Name:**  
 Register as a Volunteer  
 
@@ -296,7 +296,7 @@ A new volunteer registers in the system so they can be assigned inquiries and pr
 
 ---
 
-## Use Case: Respond to Inquiry
+## Use Case 2: Respond to Inquiry
 **Name:**  
 Respond to Inquiry  
 
