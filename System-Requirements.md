@@ -2,34 +2,34 @@
 
 ### 1. Submitting and Viewing Forms
 
-* Users should be able to fill out and submit a report form in a maximum of 3 clicks.
+* Users must be able to submit a report form quickly and easily. 
 
-* A form management system accessible from any mobile device.
+* The system must provide a mobile-friendly interface for form submission.
 
 ### 2. Volunteer Identification and Data Management
 
-* Volunteers will be verified using their phone number and ID.
+* Volunteers must be verified using their phone number and ID.
 
-* Database storing volunteers experience level, equipment, and geographical assignment.
+* The system must maintain a database of volunteers’ experience levels, equipment, and geographical assignments.
 
-### 3. Efficient Volunteer Assignment Process
+### 3. Volunteer Assignment
 
-* The system should recommend a volunteer within 5 seconds based on location, availability, and experience.
+* The system must recommend suitable volunteers based on location, availability, and experience.
 
 ### 4. Task Management and History Retention
 
-* Every reported swarm should be saved in the system, with access to case history by volunteer or location.
+* All reported cases must be saved in the system with a history that can be accessed by volunteer or location.
 
 ## Non-Functional Requirements
 
-### 1. Fast and Easy Access
+### 1. Performance and Accessibility
 
-* Page load times should not exceed 2 seconds for key functionalities.
+* The platform must load key pages in 2 seconds or less.
 
-### 2. Free System
+### 2. Cost and Licensing
 
-* The platform will be open-source and free to use, with no subscription or payment required from volunteers.
+* The platform must be free to use and open-source.
 
-### 3. Data and Statistics
+### 3. Analytics and Reporting
 
-* Reports on swarm incidents, response times, and swarm distribution will be displayed in a dashboard with an export-to-Excel feature.
+* The platform must include a dashboard that displays swarm incident statistics, response times, and distribution. Reports must be exportable to Excel.
