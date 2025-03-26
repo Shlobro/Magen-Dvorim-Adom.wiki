@@ -134,23 +134,36 @@ A user accesses the website, fills out the inquiry form, and attaches a required
 
 # Coordinators Use Cases:
 
-### Use Case 1: Coordinator Login
-**Name:** Login  
-**Brief Description:** The coordinator logs into the system to manage inquiries and volunteers.  
-**Actors:** Coordinator  
+### Use Case 1: Register as a Coordinator
+**Name:** Coordinator Registration  
+**Brief Description:** A prospective coordinator creates their own account within the system, providing the necessary information to gain access to inquiry and volunteer management functionalities.  
+**Actors:**Coordinator  
 **Preconditions:**  
 - The system is online and accessible.  
+- The coordinator has permission or is allowed by policy to self-register. (For instance, there might be an “invite code,” a link provided by an admin, or an open registration portal.)  
 **Basic Flow:**  
-- The coordinator enters login credentials.  
-- The system verifies the credentials.  
-- The coordinator gains access to the system.  
+- The coordinator visits the registration page or portal designated for coordinators.  
+- The coordinator enters required information (e.g., name, email, desired credentials, any unique registration code if applicable).  
+- The system validates the submitted data (checks for duplicates, validates email, etc.).  
+- The system either immediately creates the coordinator account or places it into a “pending approval” state, depending on organizational policies.  
+- The coordinator receives confirmation (e.g., a notification on-screen or an email) that the registration has been completed or is pending review.  
 **Alternate Flows:**  
-- The coordinator logs in using a saved session.  
+- **Editing Registration Information Before Final Submission:**  
+  - The coordinator realizes some details need correction (e.g., name spelling).  
+  - The coordinator edits and updates the form.  
+  - The system proceeds with validation once the coordinator resubmits.  
+- **Admin Approval Needed:**  
+  - The coordinator’s registration is placed into a pending state.  
+  - An admin reviews the registration request.  
+  - Upon approval, the system notifies the coordinator that the account is active.  
 **Exception Flows:**  
-- Incorrect credentials prevent login.  
-- The system is temporarily unavailable.  
+- Incomplete Registration Data: The coordinator omits required fields; the system highlights missing information and prompts for completion.  
+- Duplicate or Invalid Credentials: The email or username is already in use, or fails validation; the system rejects the submission and requests a valid alternative.  
+- System Error: A technical error prevents the account from being created. The coordinator may be asked to retry after some time or contact support.  
 **Post Conditions:**  
-- The coordinator is authenticated and can manage inquiries and volunteers.
+- The coordinator either has an active account ready for login or awaits admin approval.  
+- The system reflects the updated list of coordinators, with the newly registered coordinator visible (or pending approval if required).
+
 
 ### Use Case 2: Receiving an Inquiry from a User
 **Name:** Receive Inquiry from User  
@@ -197,25 +210,7 @@ A user accesses the website, fills out the inquiry form, and attaches a required
 **Postconditions:**
 - The inquiry is successfully assigned and delivered to a volunteer who is ready to handle it.
 
-### Use Case 4: Managing Inquiries and Volunteers
-**Name:** Manage Inquiries and Volunteers  
-**Brief Description:** The coordinator oversees both inquiries and volunteer assignments.  
-**Actors:** Coordinator  
-**Preconditions:**  
-- The system provides access to inquiry and volunteer data.  
-**Basic Flow:**  
-- The coordinator accesses the inquiry management system.  
-- The coordinator updates inquiry statuses.  
-- The coordinator assigns or reassigns volunteers.  
-- The system saves all updates.  
-**Alternate Flows:**  
-- The coordinator reviews historical inquiry records.  
-**Exception Flows:**  
-- The system does not allow modifications due to an error.  
-**Post Conditions:**  
-- Inquiries and volunteer assignments are successfully updated.
-
-### Use Case 5: Receiving an Inquiry Summary from a Volunteer
+### Use Case 4: Receiving an Inquiry Summary from a Volunteer
 **Name:** Receive Inquiry Summary from Volunteer  
 **Brief Description:** The coordinator receives a summary report from a volunteer after they have handled an inquiry.  
 **Actors:** Coordinator  
@@ -232,35 +227,23 @@ A user accesses the website, fills out the inquiry form, and attaches a required
 **Post Conditions:**  
 - The inquiry status is updated with the final report.
 
-### Use Case 6: Register as a Coordinator
-**Name:** Coordinator Registration  
-**Brief Description:** A prospective coordinator creates their own account within the system, providing the necessary information to gain access to inquiry and volunteer management functionalities.  
-**Actors:**Coordinator  
+### Use Case 5: Managing Inquiries and Volunteers
+**Name:** Manage Inquiries and Volunteers  
+**Brief Description:** The coordinator oversees both inquiries and volunteer assignments.  
+**Actors:** Coordinator  
 **Preconditions:**  
-- The system is online and accessible.  
-- The coordinator has permission or is allowed by policy to self-register. (For instance, there might be an “invite code,” a link provided by an admin, or an open registration portal.)  
+- The system provides access to inquiry and volunteer data.  
 **Basic Flow:**  
-- The coordinator visits the registration page or portal designated for coordinators.  
-- The coordinator enters required information (e.g., name, email, desired credentials, any unique registration code if applicable).  
-- The system validates the submitted data (checks for duplicates, validates email, etc.).  
-- The system either immediately creates the coordinator account or places it into a “pending approval” state, depending on organizational policies.  
-- The coordinator receives confirmation (e.g., a notification on-screen or an email) that the registration has been completed or is pending review.  
+- The coordinator accesses the inquiry management system.  
+- The coordinator updates inquiry statuses.  
+- The coordinator assigns or reassigns volunteers.  
+- The system saves all updates.  
 **Alternate Flows:**  
-- **Editing Registration Information Before Final Submission:**  
-  - The coordinator realizes some details need correction (e.g., name spelling).  
-  - The coordinator edits and updates the form.  
-  - The system proceeds with validation once the coordinator resubmits.  
-- **Admin Approval Needed:**  
-  - The coordinator’s registration is placed into a pending state.  
-  - An admin reviews the registration request.  
-  - Upon approval, the system notifies the coordinator that the account is active.  
+- The coordinator reviews historical inquiry records.  
 **Exception Flows:**  
-- Incomplete Registration Data: The coordinator omits required fields; the system highlights missing information and prompts for completion.  
-- Duplicate or Invalid Credentials: The email or username is already in use, or fails validation; the system rejects the submission and requests a valid alternative.  
-- System Error: A technical error prevents the account from being created. The coordinator may be asked to retry after some time or contact support.  
+- The system does not allow modifications due to an error.  
 **Post Conditions:**  
-- The coordinator either has an active account ready for login or awaits admin approval.  
-- The system reflects the updated list of coordinators, with the newly registered coordinator visible (or pending approval if required).
+- Inquiries and volunteer assignments are successfully updated.
 
 # Volunteer Use Cases
 
