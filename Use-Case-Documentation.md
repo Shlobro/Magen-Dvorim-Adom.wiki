@@ -68,7 +68,7 @@
 **Post Conditions:**  
 - The user successfully reaches the website.
 
-## Use Case 2: Access and Submit Inquiry with Photo Attachment
+### Use Case 2: Access and Submit Inquiry with Photo Attachment
 
 **Name:**  
 Access and Submit Inquiry with Photo Attachment
@@ -121,6 +121,45 @@ A user accesses the website, fills out the inquiry form, and attaches a required
 **Post Conditions:**  
 - The inquiry is successfully submitted and recorded in the system along with the attached photo.  
 - In the case of errors, the inquiry is not submitted, and the user receives an appropriate error message.
+
+### Use Case 3: Submit Swarm Rescue Feedback
+
+**Name:** 
+Submit Swarm Rescue Feedback  
+
+**Brief Description:**  
+At the end of the swarm rescue process, once the volunteer marks the inquiry as complete, the user is prompted to provide feedback. A short message from the organization expresses gratitude for the user’s assistance in saving the swarm, and the user may select their satisfaction level and optionally add comments.  
+
+**Actors:**  
+- User  
+
+**Preconditions:**  
+- The volunteer has closed or completed the swarm rescue submission.  
+- The system automatically prompts the user for feedback once the rescue process is marked complete.  
+
+**Basic Flow:**  
+- The system displays a thank-you note (e.g., “We are grateful for your help in supporting the rescue of this swarm.”).  
+- The user is presented with a feedback form containing:  
+  - **Satisfaction Level**: “I am satisfied,” “It was fine,” or “Not satisfied.”  
+  - **Additional Comments (optional)**.  
+- The user selects a satisfaction level and, if desired, enters comments.  
+- The user submits the feedback.  
+- The system stores the feedback and displays a confirmation message.
+
+**Alternate Flows:**  
+- **User Declines Feedback:**  
+  - The user receives the prompt but chooses not to provide feedback.  
+  - The user does not open or respond to the feedback form.  
+
+**Exception Flows:**  
+- **System Error:**  
+  - If an error occurs (e.g., network/server issue), the system notifies the user that the feedback could not be processed.  
+- **Incomplete Feedback (If Satisfaction Level is Required):**  
+  - If the system mandates a satisfaction selection but the user leaves it blank, the user is prompted to choose an option before submission.
+
+**Post Conditions:**  
+- The system records the user’s feedback for reference and quality improvement if submitted.  
+- The user receives a confirmation message upon successful submission, or no further action occurs if the user declines to respond.
 
 # Coordinators Use Cases:
 
