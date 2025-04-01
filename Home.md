@@ -1,4 +1,4 @@
-![](https://github.com/Shlobro/Red-Shield-Bees/blob/main/MDA.png?raw=true)
+![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/public/images/magen%20dvorim%20adom%20title.jpg?raw=true)
 
 # Magen Dvorim Adom
 Welcome to the **Magen Dvorim Adom** project wiki! <br>This system is designed to optimize and manage bee swarm rescue operations across Israel.
