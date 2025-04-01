@@ -14,7 +14,7 @@
 
 ## Use-Case UML
 
-![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/magen%20dvorim%20adom%20UML.png?raw=true)
+![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/public/images/magen%20dvorim%20adom%20UML.png?raw=true)
 
 # Use-Case Templates
 
