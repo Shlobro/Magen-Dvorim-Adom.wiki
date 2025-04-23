@@ -3,10 +3,6 @@
 
 
 
-![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/public/images/Design.png?raw=true)
-
-
-
 # Presentation Layer
 
 The Presentation Layer is the topmost layer of a software architecture responsible for interacting directly with users (both end-users and administrators). It handles user input, renders views, and provides feedback based on application state.
@@ -48,6 +44,10 @@ The Data Layer is responsible for persistent storage, retrieval, and management 
 - **Cloudinary**
   - Manages media assets (photos, attachments).
   - Offers on-the-fly transformations, CDN delivery, and secure upload APIs.
+
+
+![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/public/images/Design.png?raw=true)
+
 
 ---
 
