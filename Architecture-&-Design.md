@@ -45,7 +45,7 @@ The Data Layer is responsible for persistent storage, retrieval, and management 
   - Manages media assets (photos, attachments).
   - Offers on-the-fly transformations, CDN delivery, and secure upload APIs.
 
-
+## DB Design
 ![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/public/images/Design.png?raw=true)
 
 
