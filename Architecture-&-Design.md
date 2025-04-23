@@ -13,7 +13,7 @@ The Presentation Layer manages all user interactions. It displays pages, capture
 - **Inquiry Form Page**: Collects inquiry details and photo upload.
 - **Role Dashboards**: Interfaces for Volunteers, Coordinators, Admins, and Users based on role.
 
----
+<br>
 
 # Data Layer
 
