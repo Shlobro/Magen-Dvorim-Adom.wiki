@@ -22,7 +22,7 @@ The Presentation Layer is the topmost layer of a software architecture responsib
 - **Inquiry Form Page**: A structured form that collects user data and photo attachments, with client-side checks for required fields and file formats.
 - **Role-Specific Dashboards**: Customized interfaces for End-Users, Volunteers, Coordinators, and Admins, showing only the features pertinent to the logged-in role.
 
----
+
 
 # Data Layer
 
