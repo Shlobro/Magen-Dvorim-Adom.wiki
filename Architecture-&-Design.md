@@ -24,6 +24,6 @@ The Data Layer stores and retrieves all system data and manages media uploads.
 - **Cloudinary**: Handles photo uploads and serves images efficiently.
 
 ---
-
+![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/public/images/Design.png?raw=true)
 
 *This document outlines the key purposes and components of both the Presentation Layer and Data Layer in a three-tier architecture.*
