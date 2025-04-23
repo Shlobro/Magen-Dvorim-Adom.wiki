@@ -1,3 +1,5 @@
+---
+
 ![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/public/images/Architechture.png?raw=true)
 
 ---
@@ -25,4 +27,5 @@ The Data Layer stores and retrieves all system data and manages media uploads.
 
 ---
 ![](https://github.com/Shlobro/Magen-Dvorim-Adom/blob/main/public/images/Design.png?raw=true)
+---
 
