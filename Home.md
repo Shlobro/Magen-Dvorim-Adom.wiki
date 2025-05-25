@@ -8,7 +8,7 @@ Welcome to the **Magen Dvorim Adom** project wiki! <br>This system is designed t
 * [[System Requirements]]
 * [[Risk Assessment]]
 * [[Use Case Documentation]]
-
+* [[Test Plan]]
 ## Project Status
 🚀 Currently in development
 
