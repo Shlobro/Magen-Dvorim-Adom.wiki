@@ -10,7 +10,7 @@ Welcome to the **Magen Dvorim Adom** project wiki! <br>This system is designed t
 * [[Use Case Documentation]]
 * [[Test Plan]]
 ## Project Status
-🚀 Currently in development
+🚀 WebApp launched and live at [Magen Dvorim Adom](https://magendovrimadom.web.app/)
 
 ## Key Features
 * Structured digital management system for bee swarm rescue
