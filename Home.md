@@ -23,7 +23,7 @@ Welcome to the **Magen Dvorim Adom** project wiki! <br>This system is designed t
 2. Review the [[System Requirements]] for detailed specifications
 3. Understand the system design in [[Risk Assessment]]
 4. Review potential risks in [[Use Case Documentation]]
-5. Download the complete User & Developer Guide (Hebrew)[Magen Dvorim Adom – Complete User & Developer Guide (Hebrew)](https://github.com/shlobro/magen-dvorim-adom/raw/main/Magen%20Dvorim%20Adom%20–%20Complete%20User%20&%20Developer%20Guide%20(Hebrew).pdf)
+5. Download [Magen Dvorim Adom – Complete User & Developer Guide (Hebrew)](https://github.com/shlobro/magen-dvorim-adom/raw/main/Magen%20Dvorim%20Adom%20–%20Complete%20User%20&%20Developer%20Guide%20(Hebrew).pdf)
 
 
 ## Contact
